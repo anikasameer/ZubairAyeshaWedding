@@ -6,8 +6,8 @@
 (() => {
   const P = new URLSearchParams(location.search);
   const ALL = [
-    { n: "1", code: "m", day: 3,  en: "Mehendi & Nikkah", when: "Thu, 3 December · 6:00 PM",
-      ics: ["Mehendi & Nikkah — Zubair & Ayesha", "20261203T180000", "20261203T233000", "Red Castle Hotel, Sharjah, UAE", "https://maps.app.goo.gl/3uapPVN33KMwAh1v8"] },
+    { n: "1", code: "m", day: 3,  en: "Mehendi & Nikkah", when: "Thu, 3 December · 5:30 PM",
+      ics: ["Mehendi & Nikkah — Zubair & Ayesha", "20261203T173000", "20261203T233000", "Red Castle Hotel, Sharjah, UAE", "https://maps.app.goo.gl/3uapPVN33KMwAh1v8"] },
     { n: "2", code: "b", day: 11, en: "Baraat", when: "Fri, 11 December · 6:00 PM",
       ics: ["Baraat — Zubair & Ayesha", "20261211T180000", "20261211T230000", "Occidental Sharjah Grand, Sharjah, UAE", "https://maps.app.goo.gl/42kiVg1pUCaV4gQe6"] },
     { n: "3", code: "v", day: 13, en: "Walima", when: "Sun, 13 December · 7:00 PM",
